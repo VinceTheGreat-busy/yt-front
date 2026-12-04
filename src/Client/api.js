@@ -1,6 +1,6 @@
 import axios from "axios";
 
-const backendURL = import.meta.env.VITE_BACKEND_API || "http://127.0.0.1:8000"
+const backendURL = import.meta.env.VITE_BACKEND_API
 
 export const api = axios.create({
     baseURL: backendURL,
